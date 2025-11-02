@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TallerS1_Jgualotuna", "TallerS1_Jgualotuna.csproj", "{0AE2B39A-D09E-4C1F-B63F-7CD9F83CDB57}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0AE2B39A-D09E-4C1F-B63F-7CD9F83CDB57}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0AE2B39A-D09E-4C1F-B63F-7CD9F83CDB57}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0AE2B39A-D09E-4C1F-B63F-7CD9F83CDB57}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0AE2B39A-D09E-4C1F-B63F-7CD9F83CDB57}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {00FB12BD-AB5C-4A7A-9690-1919E53966AB}
+	EndGlobalSection
+EndGlobal
